@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:13Z",
+ "generated": "2026-12-05T20:14Z",
  "projects": [
   {
    "project": "AAD_Science",
@@ -30,25 +30,25 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 5.132,
-   "charged_su_per_hour_7d": 4.527,
+   "charged_su_per_hour_7d": 4.784,
    "su_per_hour": 5.132,
    "su_per_year": 44956,
    "quota_cores": 64,
    "expired": false,
-   "used": 831,
+   "used": 954,
    "used_by": [
     {
      "name": "omics",
-     "su": 520,
-     "hours": 186
+     "su": 604,
+     "hours": 210
     },
     {
      "name": "aad",
-     "su": 310,
-     "hours": 186
+     "su": 350,
+     "hours": 210
     }
    ],
-   "pct_used": 1.8,
+   "pct_used": 2.1,
    "runs_out": "2027-11-28"
   },
   {
@@ -113,7 +113,7 @@
    "su_per_year": 14866,
    "quota_cores": 0,
    "expired": true,
-   "used": 16776,
+   "used": 16816,
    "used_by": [
     {
      "name": "jhub-server (deleted)",
@@ -122,8 +122,8 @@
     },
     {
      "name": "ecostats",
-     "su": 5464,
-     "hours": 3276
+     "su": 5504,
+     "hours": 3300
     },
     {
      "name": "estinel (deleted)",
@@ -152,8 +152,8 @@
     },
     {
      "name": "relay",
-     "su": 22,
-     "hours": 755
+     "su": 23,
+     "hours": 779
     },
     {
      "name": "deleted VM",
@@ -171,7 +171,7 @@
      "hours": 31
     }
    ],
-   "pct_used": 104.8,
+   "pct_used": 105.1,
    "runs_out": "over budget"
   },
   {
@@ -210,20 +210,20 @@
    "su_per_year": 12133,
    "quota_cores": 58,
    "expired": false,
-   "used": 7785,
+   "used": 7818,
    "used_by": [
     {
      "name": "AntPro2",
-     "su": 7196,
-     "hours": 5937
+     "su": 7225,
+     "hours": 5961
     },
     {
      "name": "gpud",
-     "su": 589,
-     "hours": 3405
+     "su": 593,
+     "hours": 3429
     }
    ],
-   "pct_used": 31.1,
+   "pct_used": 31.3,
    "runs_out": "2028-05-05"
   },
   {
@@ -254,15 +254,15 @@
    "su_per_year": 7998,
    "quota_cores": 128,
    "expired": false,
-   "used": 214,
+   "used": 236,
    "used_by": [
     {
      "name": "cliotop3",
-     "su": 214,
-     "hours": 234
+     "su": 236,
+     "hours": 258
     }
    ],
-   "pct_used": 2.7,
+   "pct_used": 2.9,
    "runs_out": "2027-11-25"
   },
   {
@@ -335,35 +335,35 @@
    "su_per_year": 15048,
    "quota_cores": 256,
    "expired": false,
-   "used": 11431,
+   "used": 11473,
    "used_by": [
     {
      "name": "raadmount",
-     "su": 3619,
-     "hours": 6592
+     "su": 3632,
+     "hours": 6616
     },
     {
      "name": "raadsync2",
-     "su": 3309,
-     "hours": 6605
+     "su": 3321,
+     "hours": 6629
     },
     {
      "name": "raadsync3",
-     "su": 3017,
-     "hours": 6601
+     "su": 3028,
+     "hours": 6625
     },
     {
      "name": "ghrunner",
-     "su": 1478,
-     "hours": 6483
+     "su": 1484,
+     "hours": 6507
     },
     {
      "name": "pawsey-test-01",
-     "su": 8,
-     "hours": 594
+     "su": 9,
+     "hours": 618
     }
    ],
-   "pct_used": 71.4,
+   "pct_used": 71.7,
    "runs_out": "2027-03-25"
   },
   {
@@ -426,12 +426,12 @@
    "su_per_year": 15996,
    "quota_cores": 64,
    "expired": false,
-   "used": 78028,
+   "used": 78071,
    "used_by": [
     {
      "name": "raatd2",
-     "su": 39127,
-     "hours": 42855
+     "su": 39149,
+     "hours": 42879
     },
     {
      "name": "deleted VM",
@@ -440,8 +440,8 @@
     },
     {
      "name": "marinepredlab",
-     "su": 12091,
-     "hours": 13243
+     "su": 12113,
+     "hours": 13267
     },
     {
      "name": "deleted VM",
