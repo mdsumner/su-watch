@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:07Z",
+ "generated": "2026-12-12T20:14Z",
  "projects": [
   {
    "project": "AAD_Science",
@@ -30,25 +30,25 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 5.132,
-   "charged_su_per_hour_7d": 4.949,
+   "charged_su_per_hour_7d": 4.918,
    "su_per_hour": 5.132,
    "su_per_year": 44956,
    "quota_cores": 64,
    "expired": false,
-   "used": 1677,
+   "used": 1795,
    "used_by": [
     {
      "name": "omics",
-     "su": 1092,
-     "hours": 351
+     "su": 1172,
+     "hours": 374
     },
     {
      "name": "aad",
-     "su": 585,
-     "hours": 351
+     "su": 624,
+     "hours": 374
     }
    ],
-   "pct_used": 3.7,
+   "pct_used": 4.0,
    "runs_out": "2027-11-28"
   },
   {
@@ -108,12 +108,12 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 1.697,
-   "charged_su_per_hour_7d": 1.636,
+   "charged_su_per_hour_7d": 1.626,
    "su_per_hour": 1.697,
    "su_per_year": 14866,
    "quota_cores": 0,
    "expired": true,
-   "used": 17056,
+   "used": 17095,
    "used_by": [
     {
      "name": "jhub-server (deleted)",
@@ -122,8 +122,8 @@
     },
     {
      "name": "ecostats",
-     "su": 5740,
-     "hours": 3441
+     "su": 5778,
+     "hours": 3464
     },
     {
      "name": "estinel (deleted)",
@@ -143,7 +143,7 @@
     {
      "name": "relay",
      "su": 27,
-     "hours": 920
+     "hours": 943
     },
     {
      "name": "claude-test-4",
@@ -171,7 +171,7 @@
      "hours": 31
     }
    ],
-   "pct_used": 106.6,
+   "pct_used": 106.8,
    "runs_out": "over budget"
   },
   {
@@ -205,25 +205,25 @@
    ],
    "unrated_flavours": [],
    "list_su_per_hour": 1.385,
-   "charged_su_per_hour_7d": 1.336,
+   "charged_su_per_hour_7d": 1.327,
    "su_per_hour": 1.385,
    "su_per_year": 12133,
    "quota_cores": 58,
    "expired": false,
-   "used": 8013,
+   "used": 8045,
    "used_by": [
     {
      "name": "AntPro2",
-     "su": 7396,
-     "hours": 6102
+     "su": 7423,
+     "hours": 6125
     },
     {
      "name": "gpud",
-     "su": 618,
-     "hours": 3570
+     "su": 622,
+     "hours": 3593
     }
    ],
-   "pct_used": 32.1,
+   "pct_used": 32.2,
    "runs_out": "2028-05-05"
   },
   {
@@ -249,20 +249,20 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 0.913,
-   "charged_su_per_hour_7d": 0.875,
+   "charged_su_per_hour_7d": 0.87,
    "su_per_hour": 0.913,
    "su_per_year": 7998,
    "quota_cores": 128,
    "expired": false,
-   "used": 363,
+   "used": 384,
    "used_by": [
     {
      "name": "cliotop3",
-     "su": 363,
-     "hours": 398
+     "su": 384,
+     "hours": 421
     }
    ],
-   "pct_used": 4.5,
+   "pct_used": 4.8,
    "runs_out": "2027-11-25"
   },
   {
@@ -330,41 +330,41 @@
     "m2.large"
    ],
    "list_su_per_hour": 0.699,
-   "charged_su_per_hour_7d": 1.698,
-   "su_per_hour": 1.698,
-   "su_per_year": 14878,
+   "charged_su_per_hour_7d": 1.678,
+   "su_per_hour": 1.678,
+   "su_per_year": 14695,
    "quota_cores": 256,
    "expired": false,
-   "used": 11722,
+   "used": 11760,
    "used_by": [
     {
      "name": "raadmount",
-     "su": 3710,
-     "hours": 6758
+     "su": 3722,
+     "hours": 6780
     },
     {
      "name": "raadsync2",
-     "su": 3392,
-     "hours": 6771
+     "su": 3403,
+     "hours": 6793
     },
     {
      "name": "raadsync3",
-     "su": 3093,
-     "hours": 6767
+     "su": 3103,
+     "hours": 6789
     },
     {
      "name": "ghrunner",
-     "su": 1516,
-     "hours": 6650
+     "su": 1521,
+     "hours": 6672
     },
     {
      "name": "pawsey-test-01",
      "su": 11,
-     "hours": 761
+     "hours": 783
     }
    ],
-   "pct_used": 73.3,
-   "runs_out": "2027-03-26"
+   "pct_used": 73.5,
+   "runs_out": "2027-03-28"
   },
   {
    "project": "trend",
@@ -421,17 +421,17 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 1.826,
-   "charged_su_per_hour_7d": 1.761,
+   "charged_su_per_hour_7d": 1.772,
    "su_per_hour": 1.826,
    "su_per_year": 15996,
    "quota_cores": 64,
    "expired": false,
-   "used": 78329,
+   "used": 78375,
    "used_by": [
     {
      "name": "raatd2",
-     "su": 39277,
-     "hours": 43020
+     "su": 39300,
+     "hours": 43045
     },
     {
      "name": "deleted VM",
@@ -440,8 +440,8 @@
     },
     {
      "name": "marinepredlab",
-     "su": 12242,
-     "hours": 13408
+     "su": 12264,
+     "hours": 13433
     },
     {
      "name": "deleted VM",
