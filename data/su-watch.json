@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:09Z",
+ "generated": "2026-12-28T20:07Z",
  "projects": [
   {
    "project": "AAD_Science",
@@ -30,25 +30,25 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 5.132,
-   "charged_su_per_hour_7d": 4.918,
+   "charged_su_per_hour_7d": 4.653,
    "su_per_hour": 5.132,
    "su_per_year": 44956,
    "quota_cores": 64,
    "expired": false,
-   "used": 3592,
+   "used": 3665,
    "used_by": [
     {
      "name": "omics",
-     "su": 2384,
-     "hours": 724
+     "su": 2433,
+     "hours": 738
     },
     {
      "name": "aad",
-     "su": 1208,
-     "hours": 724
+     "su": 1233,
+     "hours": 739
     }
    ],
-   "pct_used": 8.0,
+   "pct_used": 8.1,
    "runs_out": "2027-11-29"
   },
   {
@@ -81,6 +81,12 @@
      "su_per_hour": 0.104
     },
     {
+     "name": "opencode",
+     "status": "ACTIVE",
+     "flavor": "m3.small",
+     "su_per_hour": 0.057
+    },
+    {
      "name": "claude-test-4",
      "status": "SHELVED_OFFLOADED",
      "flavor": "m3.small",
@@ -107,27 +113,27 @@
    ],
    "idle": [],
    "unrated_flavours": [],
-   "list_su_per_hour": 1.697,
-   "charged_su_per_hour_7d": 1.636,
-   "su_per_hour": 1.697,
-   "su_per_year": 14866,
+   "list_su_per_hour": 1.754,
+   "charged_su_per_hour_7d": 1.537,
+   "su_per_hour": 1.754,
+   "su_per_year": 15365,
    "quota_cores": 256,
    "expired": false,
-   "used": 270,
+   "used": 292,
    "used_by": [
     {
      "name": "ecostats",
-     "su": 265,
-     "hours": 159
+     "su": 287,
+     "hours": 172
     },
     {
      "name": "relay",
      "su": 5,
-     "hours": 159
+     "hours": 173
     }
    ],
-   "pct_used": 0.8,
-   "runs_out": "2029-02-13"
+   "pct_used": 0.9,
+   "runs_out": "2029-01-20"
   },
   {
    "project": "Antarctic_Biodiversity_Modelling",
@@ -160,25 +166,25 @@
    ],
    "unrated_flavours": [],
    "list_su_per_hour": 1.385,
-   "charged_su_per_hour_7d": 1.319,
+   "charged_su_per_hour_7d": 1.227,
    "su_per_hour": 1.385,
    "su_per_year": 12133,
    "quota_cores": 58,
    "expired": false,
-   "used": 8527,
+   "used": 8544,
    "used_by": [
     {
      "name": "AntPro2",
-     "su": 7845,
-     "hours": 6473
+     "su": 7860,
+     "hours": 6485
     },
     {
      "name": "gpud",
-     "su": 682,
-     "hours": 3941
+     "su": 684,
+     "hours": 3952
     }
    ],
-   "pct_used": 34.1,
+   "pct_used": 34.2,
    "runs_out": "2028-05-06"
   },
   {
@@ -204,21 +210,21 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 0.913,
-   "charged_su_per_hour_7d": 0.88,
+   "charged_su_per_hour_7d": 0.821,
    "su_per_hour": 0.913,
    "su_per_year": 7998,
    "quota_cores": 128,
    "expired": false,
-   "used": 705,
+   "used": 716,
    "used_by": [
     {
      "name": "cliotop3",
-     "su": 705,
-     "hours": 772
+     "su": 716,
+     "hours": 784
     }
    ],
-   "pct_used": 8.8,
-   "runs_out": "2027-11-25"
+   "pct_used": 8.9,
+   "runs_out": "2027-11-26"
   },
   {
    "project": "pt-3210",
@@ -285,41 +291,41 @@
     "m2.large"
    ],
    "list_su_per_hour": 0.699,
-   "charged_su_per_hour_7d": 1.687,
-   "su_per_hour": 1.687,
-   "su_per_year": 14774,
+   "charged_su_per_hour_7d": 1.565,
+   "su_per_hour": 1.565,
+   "su_per_year": 13707,
    "quota_cores": 256,
    "expired": false,
-   "used": 12374,
+   "used": 12393,
    "used_by": [
     {
      "name": "raadmount",
-     "su": 3914,
-     "hours": 7130
+     "su": 3920,
+     "hours": 7141
     },
     {
      "name": "raadsync2",
-     "su": 3579,
-     "hours": 7144
+     "su": 3585,
+     "hours": 7156
     },
     {
      "name": "raadsync3",
-     "su": 3263,
-     "hours": 7140
+     "su": 3268,
+     "hours": 7151
     },
     {
      "name": "ghrunner",
-     "su": 1601,
-     "hours": 7023
+     "su": 1604,
+     "hours": 7034
     },
     {
      "name": "pawsey-test-01",
      "su": 16,
-     "hours": 1134
+     "hours": 1146
     }
    ],
-   "pct_used": 77.3,
-   "runs_out": "2027-03-27"
+   "pct_used": 77.5,
+   "runs_out": "2027-04-03"
   },
   {
    "project": "trend",
@@ -376,17 +382,17 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 1.826,
-   "charged_su_per_hour_7d": 1.772,
+   "charged_su_per_hour_7d": 1.641,
    "su_per_hour": 1.826,
    "su_per_year": 15996,
    "quota_cores": 64,
    "expired": false,
-   "used": 79012,
+   "used": 79032,
    "used_by": [
     {
      "name": "raatd2",
-     "su": 39619,
-     "hours": 43394
+     "su": 39629,
+     "hours": 43405
     },
     {
      "name": "deleted VM",
@@ -395,8 +401,8 @@
     },
     {
      "name": "marinepredlab",
-     "su": 12583,
-     "hours": 13782
+     "su": 12593,
+     "hours": 13793
     },
     {
      "name": "deleted VM",
