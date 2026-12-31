@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:12Z",
+ "generated": "2026-12-31T20:08Z",
  "projects": [
   {
    "project": "AAD_Science",
@@ -30,25 +30,25 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 5.132,
-   "charged_su_per_hour_7d": 3.828,
+   "charged_su_per_hour_7d": 3.859,
    "su_per_hour": 5.132,
    "su_per_year": 44956,
    "quota_cores": 64,
    "expired": false,
-   "used": 3773,
+   "used": 3901,
    "used_by": [
     {
      "name": "omics",
-     "su": 2505,
-     "hours": 759
+     "su": 2592,
+     "hours": 784
     },
     {
      "name": "aad",
-     "su": 1268,
-     "hours": 760
+     "su": 1309,
+     "hours": 785
     }
    ],
-   "pct_used": 8.4,
+   "pct_used": 8.7,
    "runs_out": "2027-11-30"
   },
   {
@@ -114,30 +114,30 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 1.754,
-   "charged_su_per_hour_7d": 1.262,
+   "charged_su_per_hour_7d": 1.28,
    "su_per_hour": 1.754,
    "su_per_year": 15365,
    "quota_cores": 256,
    "expired": false,
-   "used": 327,
+   "used": 371,
    "used_by": [
     {
      "name": "ecostats",
-     "su": 320,
-     "hours": 192
+     "su": 362,
+     "hours": 217
     },
     {
      "name": "relay",
      "su": 6,
-     "hours": 194
+     "hours": 219
     },
     {
      "name": "opencode",
-     "su": 1,
-     "hours": 26
+     "su": 3,
+     "hours": 51
     }
    ],
-   "pct_used": 1.0,
+   "pct_used": 1.2,
    "runs_out": "2029-01-21"
   },
   {
@@ -171,25 +171,25 @@
    ],
    "unrated_flavours": [],
    "list_su_per_hour": 1.385,
-   "charged_su_per_hour_7d": 1.005,
+   "charged_su_per_hour_7d": 0.996,
    "su_per_hour": 1.385,
    "su_per_year": 12133,
    "quota_cores": 58,
    "expired": false,
-   "used": 8573,
+   "used": 8604,
    "used_by": [
     {
      "name": "AntPro2",
-     "su": 7885,
-     "hours": 6506
+     "su": 7913,
+     "hours": 6529
     },
     {
      "name": "gpud",
-     "su": 687,
-     "hours": 3973
+     "su": 691,
+     "hours": 3996
     }
    ],
-   "pct_used": 34.3,
+   "pct_used": 34.4,
    "runs_out": "2028-05-08"
   },
   {
@@ -215,20 +215,20 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 0.913,
-   "charged_su_per_hour_7d": 0.668,
+   "charged_su_per_hour_7d": 0.658,
    "su_per_hour": 0.913,
    "su_per_year": 7998,
    "quota_cores": 128,
    "expired": false,
-   "used": 734,
+   "used": 754,
    "used_by": [
     {
      "name": "cliotop3",
-     "su": 734,
-     "hours": 804
+     "su": 754,
+     "hours": 826
     }
    ],
-   "pct_used": 9.2,
+   "pct_used": 9.4,
    "runs_out": "2027-11-27"
   },
   {
@@ -301,35 +301,35 @@
    "su_per_year": 11335,
    "quota_cores": 256,
    "expired": false,
-   "used": 12432,
+   "used": 12474,
    "used_by": [
     {
      "name": "raadmount",
-     "su": 3932,
-     "hours": 7163
+     "su": 3946,
+     "hours": 7187
     },
     {
      "name": "raadsync2",
-     "su": 3596,
-     "hours": 7178
+     "su": 3608,
+     "hours": 7202
     },
     {
      "name": "raadsync3",
-     "su": 3278,
-     "hours": 7173
+     "su": 3289,
+     "hours": 7197
     },
     {
      "name": "ghrunner",
-     "su": 1609,
-     "hours": 7056
+     "su": 1614,
+     "hours": 7080
     },
     {
      "name": "pawsey-test-01",
-     "su": 16,
-     "hours": 1168
+     "su": 17,
+     "hours": 1192
     }
    ],
-   "pct_used": 77.7,
+   "pct_used": 78.0,
    "runs_out": "2027-04-24"
   },
   {
@@ -387,17 +387,17 @@
    "idle": [],
    "unrated_flavours": [],
    "list_su_per_hour": 1.826,
-   "charged_su_per_hour_7d": 1.304,
+   "charged_su_per_hour_7d": 1.315,
    "su_per_hour": 1.826,
    "su_per_year": 15996,
    "quota_cores": 64,
    "expired": false,
-   "used": 79063,
+   "used": 79109,
    "used_by": [
     {
      "name": "raatd2",
-     "su": 39644,
-     "hours": 43422
+     "su": 39667,
+     "hours": 43447
     },
     {
      "name": "deleted VM",
@@ -406,8 +406,8 @@
     },
     {
      "name": "marinepredlab",
-     "su": 12609,
-     "hours": 13810
+     "su": 12631,
+     "hours": 13835
     },
     {
      "name": "deleted VM",
